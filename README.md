@@ -12,7 +12,7 @@
 | **Materia** | Base de Datos I — INF-312 |
 | **Docente** | Ing. Msc. Juan Carlos Peinado Pereira |
 | **Repositorio del curso** | [profjcp/inf312-base-de-datos](https://github.com/profjcp/inf312-base-de-datos) |
-| **Repositorio personal** | [MoDz7Dev/Proyectos_ED1](https://github.com/MoDz7Dev/Proyectos_ED1) |
+| **Repositorio personal** | [MoDz7Dev/Base_De_Datos_Clases](https://github.com/MoDz7Dev/Base_De_Datos_Clases) |
 
 ---
 
@@ -75,7 +75,7 @@ Objetos programables incluidos en el script:
 ## 🗂️ Estructura general
 
 ```
-Proyectos_ED1/
+Base_De_Datos_Clases/
 ├── README.md                        # Este archivo
 ├── codigo_base_referencial.py       # Código base entregado en clases
 ├── casa_fotoestudio_pos/            # Proyecto final (POS)
