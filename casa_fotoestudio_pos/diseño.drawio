@@ -1,0 +1,773 @@
+<mxfile host="app.diagrams.net" agent="drawio" version="24.7.17" type="device" modified="2026-12-03T12:00:00.000Z">
+  <diagram id="p-conceptual" name="1. Modelo Conceptual (UML)">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p1-titulo" value="&lt;b&gt;1. Modelo Conceptual (UML) - Casa del Fotoestudio - Sistema Punto de Venta&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-sub" value="INF-312 Base de Datos I - Unidad II: diseño conceptual bajo modelo orientado a objetos (clases, atributos, {PK}, {FK}, {UQ} y multiplicidades)" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="52" width="1200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario" value="Usuario" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#DDEBF7;strokeColor=#1F3864;fontColor=#1F3864;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="300" height="206" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario-0" value="- id: Integer {PK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="Usuario">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario-1" value="- usuario: String {UQ}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Usuario">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario-2" value="- password: String" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Usuario">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario-3" value="- nombre: String" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Usuario">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario-4" value="- rol: Rol {Administrador, Vendedor...}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Usuario">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario-5" value="- codigo: String(4) {UQ}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Usuario">
+          <mxGeometry y="140" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario-6" value="- activo: Boolean" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Usuario">
+          <mxGeometry y="162" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario-7" value="- fechaCreacion: Date" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Usuario">
+          <mxGeometry y="184" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Asistencia" value="Asistencia" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#DDEBF7;strokeColor=#1F3864;fontColor=#1F3864;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="430" width="300" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="Asistencia-0" value="- id: Integer {PK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="Asistencia">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Asistencia-1" value="- usuarioId: Integer {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="Asistencia">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Asistencia-2" value="- usuarioNombre: String" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Asistencia">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Asistencia-3" value="- usuarioRol: String" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Asistencia">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Asistencia-4" value="- codigoEmpleado: String(4)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Asistencia">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Asistencia-5" value="- fechaEntrada: DateTime" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Asistencia">
+          <mxGeometry y="140" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Asistencia-6" value="- fechaSalida: DateTime" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Asistencia">
+          <mxGeometry y="162" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Asistencia-7" value="- generadoHoy: Decimal" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Asistencia">
+          <mxGeometry y="184" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Asistencia-8" value="- activo: Boolean" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Asistencia">
+          <mxGeometry y="206" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Venta" value="Venta" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#DDEBF7;strokeColor=#1F3864;fontColor=#1F3864;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="90" width="300" height="316" as="geometry" />
+        </mxCell>
+        <mxCell id="Venta-0" value="- id: Integer {PK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="Venta">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Venta-1" value="- numeroVenta: String {UQ}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Venta">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Venta-2" value="- fechaVenta: DateTime" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Venta">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Venta-3" value="- vendedorId: Integer {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="Venta">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Venta-4" value="- vendedorNombre: String" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Venta">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Venta-5" value="- cliente: String" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Venta">
+          <mxGeometry y="140" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Venta-6" value="- subtotal: Decimal" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Venta">
+          <mxGeometry y="162" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Venta-7" value="- impuesto: Decimal" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Venta">
+          <mxGeometry y="184" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Venta-8" value="- total: Decimal" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Venta">
+          <mxGeometry y="206" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Venta-9" value="- estado: EstadoVenta" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Venta">
+          <mxGeometry y="228" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Venta-10" value="- metodoPago: MetodoPago" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Venta">
+          <mxGeometry y="250" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Venta-11" value="- observaciones: Text" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Venta">
+          <mxGeometry y="272" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Venta-12" value="- fechaCreacion: DateTime" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Venta">
+          <mxGeometry y="294" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="CuadreCaja" value="CuadreCaja" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#DDEBF7;strokeColor=#1F3864;fontColor=#1F3864;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="500" width="300" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="CuadreCaja-0" value="- id: Integer {PK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="CuadreCaja">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="CuadreCaja-1" value="- fechaCuadre: DateTime" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="CuadreCaja">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="CuadreCaja-2" value="- usuarioId: Integer {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="CuadreCaja">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="CuadreCaja-3" value="- usuarioNombre: String" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="CuadreCaja">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="CuadreCaja-4" value="- usuarioRol: String" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="CuadreCaja">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="CuadreCaja-5" value="- codigoEmpleado: String(4)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="CuadreCaja">
+          <mxGeometry y="140" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="CuadreCaja-6" value="- totalMonedas: Decimal" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="CuadreCaja">
+          <mxGeometry y="162" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="CuadreCaja-7" value="- totalBilletes: Decimal" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="CuadreCaja">
+          <mxGeometry y="184" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="CuadreCaja-8" value="- totalEfectivo: Decimal" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="CuadreCaja">
+          <mxGeometry y="206" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="CuadreCaja-9" value="- observaciones: Text" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="CuadreCaja">
+          <mxGeometry y="228" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleVenta" value="DetalleVenta" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#DDEBF7;strokeColor=#1F3864;fontColor=#1F3864;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="720" y="90" width="300" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleVenta-0" value="- id: Integer {PK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="DetalleVenta">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleVenta-1" value="- ventaId: Integer {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="DetalleVenta">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleVenta-2" value="- productoId: Integer {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="DetalleVenta">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleVenta-3" value="- productoNombre: String" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="DetalleVenta">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleVenta-4" value="- productoSku: String" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="DetalleVenta">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleVenta-5" value="- cantidad: Integer" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="DetalleVenta">
+          <mxGeometry y="140" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleVenta-6" value="- precioUnitario: Decimal" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="DetalleVenta">
+          <mxGeometry y="162" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleVenta-7" value="- subtotal: Decimal" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="DetalleVenta">
+          <mxGeometry y="184" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleVenta-8" value="- tipoProducto: String" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="DetalleVenta">
+          <mxGeometry y="206" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleVenta-9" value="- extras: JSON" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="DetalleVenta">
+          <mxGeometry y="228" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleMoneda" value="DetalleMoneda" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#DDEBF7;strokeColor=#1F3864;fontColor=#1F3864;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="720" y="400" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleMoneda-0" value="- id: Integer {PK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="DetalleMoneda">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleMoneda-1" value="- cuadreId: Integer {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="DetalleMoneda">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleMoneda-2" value="- denominacion: Decimal" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="DetalleMoneda">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleMoneda-3" value="- cantidad: Integer" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="DetalleMoneda">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleMoneda-4" value="- subtotal: Decimal" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="DetalleMoneda">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleBillete" value="DetalleBillete" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#DDEBF7;strokeColor=#1F3864;fontColor=#1F3864;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="720" y="600" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleBillete-0" value="- id: Integer {PK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="DetalleBillete">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleBillete-1" value="- cuadreId: Integer {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="DetalleBillete">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleBillete-2" value="- denominacion: Decimal" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="DetalleBillete">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleBillete-3" value="- cantidad: Integer" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="DetalleBillete">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="DetalleBillete-4" value="- subtotal: Decimal" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="DetalleBillete">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Producto" value="Producto" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#DDEBF7;strokeColor=#1F3864;fontColor=#1F3864;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="90" width="300" height="294" as="geometry" />
+        </mxCell>
+        <mxCell id="Producto-0" value="- id: Integer {PK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="Producto">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Producto-1" value="- sku: String {UQ}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Producto">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Producto-2" value="- nombre: String" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Producto">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Producto-3" value="- categoriaId: Integer {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="Producto">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Producto-4" value="- descripcion: Text" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Producto">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Producto-5" value="- precio: Decimal" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Producto">
+          <mxGeometry y="140" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Producto-6" value="- stock: Integer" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Producto">
+          <mxGeometry y="162" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Producto-7" value="- stockMinimo: Integer" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Producto">
+          <mxGeometry y="184" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Producto-8" value="- imagen: String" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Producto">
+          <mxGeometry y="206" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Producto-9" value="- activo: Boolean" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Producto">
+          <mxGeometry y="228" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Producto-10" value="- fechaCreacion: Date" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Producto">
+          <mxGeometry y="250" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Producto-11" value="- fechaActualizacion: Date" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="Producto">
+          <mxGeometry y="272" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="CategoriaProducto" value="CategoriaProducto" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#DDEBF7;strokeColor=#1F3864;fontColor=#1F3864;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="460" width="300" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="CategoriaProducto-0" value="- id: Integer {PK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="CategoriaProducto">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="CategoriaProducto-1" value="- nombre: String {UQ}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="CategoriaProducto">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="CategoriaProducto-2" value="- descripcion: String" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="CategoriaProducto">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="CategoriaProducto-3" value="- fechaCreacion: Date" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="CategoriaProducto">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="r-vende" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=1;exitY=0.15;exitDx=0;exitDy=0;entryX=0;entryY=0.15;entryDx=0;entryDy=0;startArrow=none;startFill=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Usuario" target="Venta">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-vende-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-vende">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-vende-b" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-vende">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-vende-n" value="vende" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-vende">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-registra" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;startArrow=none;startFill=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Usuario" target="Asistencia">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-registra-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-registra">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-registra-b" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-registra">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-registra-n" value="registra" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-registra">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-abre" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=1;exitY=0.6;exitDx=0;exitDy=0;entryX=0;entryY=0.15;entryDx=0;entryDy=0;startArrow=none;startFill=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Usuario" target="CuadreCaja">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-abre-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-abre">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-abre-b" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-abre">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-abre-n" value="abre" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-abre">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-contiene" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=1;exitY=0.2;exitDx=0;exitDy=0;entryX=0;entryY=0.2;entryDx=0;entryDy=0;startArrow=none;startFill=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Venta" target="DetalleVenta">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-contiene-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-contiene">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-contiene-b" value="1..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-contiene">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-contiene-n" value="contiene" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-contiene">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-aparece" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=0;exitY=0.2;exitDx=0;exitDy=0;entryX=1;entryY=0.2;entryDx=0;entryDy=0;startArrow=none;startFill=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Producto" target="DetalleVenta">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-aparece-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-aparece">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-aparece-b" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-aparece">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-aparece-n" value="se vende en" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-aparece">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-clasifica" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;startArrow=none;startFill=0;endArrow=none;endFill=0;" edge="1" parent="1" source="CategoriaProducto" target="Producto">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-clasifica-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-clasifica">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-clasifica-b" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-clasifica">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-clasifica-n" value="clasifica" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-clasifica">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-moneda" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=1;exitY=0.2;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;startArrow=none;startFill=0;endArrow=none;endFill=0;" edge="1" parent="1" source="CuadreCaja" target="DetalleMoneda">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-moneda-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-moneda">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-moneda-b" value="1..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-moneda">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-moneda-n" value="detalla" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-moneda">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-billete" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=1;exitY=0.45;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;startArrow=none;startFill=0;endArrow=none;endFill=0;" edge="1" parent="1" source="CuadreCaja" target="DetalleBillete">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-billete-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-billete">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-billete-b" value="1..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-billete">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-billete-n" value="detalla" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="r-billete">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-leyenda" value="Leyenda (notación UML)" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="700" width="300" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-leyenda-txt" value="&amp;bull; Clase: rectangulo con nombre y atributos.&lt;br&gt;&amp;bull; - atributo privado.&lt;br&gt;&amp;bull; {PK} clave primaria &amp;bull; {UQ} unico &amp;bull; {FK} foránea.&lt;br&gt;&amp;bull; Multiplicidad: 1 = exactamente uno; 0..* = cero o muchos; 1..* = uno o mas.&lt;br&gt;&amp;bull; Toda asociación N:M se resuelve con una clase intermedia (DetalleVenta)." style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#1F3864;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="p1-leyenda">
+          <mxGeometry y="26" width="300" height="144" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p-relacional" name="2. Modelo Relacional (ER)">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p2-titulo" value="&lt;b&gt;2. Modelo Relacional (ER) - Esquema implementado en MySQL 8&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-sub" value="INF-312 Base de Datos I - Unidades III y IV: claves primarias y foráneas, dominios, reglas de integridad (ON DELETE / ON UPDATE) y cardinalidades 1:N" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="52" width="1300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-usuarios" value="usuarios" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="300" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="T-usuarios-0" value="id: INT UNSIGNED {PK, AI}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="T-usuarios">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-usuarios-1" value="usuario: VARCHAR(50) {UQ}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-usuarios">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-usuarios-2" value="password: VARCHAR(255)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-usuarios">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-usuarios-3" value="nombre: VARCHAR(100)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-usuarios">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-usuarios-4" value="rol: ENUM(4 roles)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-usuarios">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-usuarios-5" value="codigo: CHAR(4) {UQ}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-usuarios">
+          <mxGeometry y="140" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-usuarios-6" value="activo: TINYINT(1)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-usuarios">
+          <mxGeometry y="162" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-usuarios-7" value="fecha_creacion: TIMESTAMP" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-usuarios">
+          <mxGeometry y="184" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-usuarios-8" value="fecha_actualizacion: TIMESTAMP" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-usuarios">
+          <mxGeometry y="206" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-asistencias" value="asistencias" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="430" width="300" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="T-asistencias-0" value="id: INT UNSIGNED {PK, AI}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="T-asistencias">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-asistencias-1" value="usuario_id: INT UNSIGNED {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="T-asistencias">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-asistencias-2" value="usuario_nombre: VARCHAR(100)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-asistencias">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-asistencias-3" value="usuario_rol: VARCHAR(50)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-asistencias">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-asistencias-4" value="codigo_empleado: CHAR(4)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-asistencias">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-asistencias-5" value="fecha_entrada: DATETIME" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-asistencias">
+          <mxGeometry y="140" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-asistencias-6" value="fecha_salida: DATETIME" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-asistencias">
+          <mxGeometry y="162" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-asistencias-7" value="generado_hoy: DECIMAL(10,2)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-asistencias">
+          <mxGeometry y="184" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-asistencias-8" value="activo: TINYINT(1)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-asistencias">
+          <mxGeometry y="206" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-ventas" value="ventas" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="90" width="300" height="316" as="geometry" />
+        </mxCell>
+        <mxCell id="T-ventas-0" value="id: INT UNSIGNED {PK, AI}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="T-ventas">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-ventas-1" value="numero_venta: VARCHAR(20) {UQ}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-ventas">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-ventas-2" value="fecha_venta: DATETIME" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-ventas">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-ventas-3" value="vendedor_id: INT UNSIGNED {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="T-ventas">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-ventas-4" value="vendedor_nombre: VARCHAR(100)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-ventas">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-ventas-5" value="cliente: VARCHAR(100)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-ventas">
+          <mxGeometry y="140" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-ventas-6" value="subtotal: DECIMAL(10,2)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-ventas">
+          <mxGeometry y="162" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-ventas-7" value="impuesto: DECIMAL(10,2)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-ventas">
+          <mxGeometry y="184" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-ventas-8" value="total: DECIMAL(10,2)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-ventas">
+          <mxGeometry y="206" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-ventas-9" value="estado: ENUM(3 estados)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-ventas">
+          <mxGeometry y="228" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-ventas-10" value="metodo_pago: ENUM(5 métodos)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-ventas">
+          <mxGeometry y="250" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-ventas-11" value="observaciones: TEXT" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-ventas">
+          <mxGeometry y="272" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-ventas-12" value="fecha_creacion: TIMESTAMP" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-ventas">
+          <mxGeometry y="294" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-cuadres" value="cuadres_caja" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="490" width="300" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="T-cuadres-0" value="id: INT UNSIGNED {PK, AI}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="T-cuadres">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-cuadres-1" value="fecha_cuadre: DATETIME" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-cuadres">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-cuadres-2" value="usuario_id: INT UNSIGNED {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="T-cuadres">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-cuadres-3" value="usuario_nombre: VARCHAR(100)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-cuadres">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-cuadres-4" value="usuario_rol: VARCHAR(50)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-cuadres">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-cuadres-5" value="codigo_empleado: CHAR(4)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-cuadres">
+          <mxGeometry y="140" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-cuadres-6" value="total_monedas: DECIMAL(10,2)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-cuadres">
+          <mxGeometry y="162" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-cuadres-7" value="total_billetes: DECIMAL(10,2)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-cuadres">
+          <mxGeometry y="184" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-cuadres-8" value="total_efectivo: DECIMAL(10,2)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-cuadres">
+          <mxGeometry y="206" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-cuadres-9" value="observaciones: TEXT" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-cuadres">
+          <mxGeometry y="228" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-detalle" value="detalle_venta" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="720" y="90" width="300" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="T-detalle-0" value="id: INT UNSIGNED {PK, AI}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="T-detalle">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-detalle-1" value="venta_id: INT UNSIGNED {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="T-detalle">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-detalle-2" value="producto_id: INT UNSIGNED {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="T-detalle">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-detalle-3" value="producto_nombre: VARCHAR(150)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-detalle">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-detalle-4" value="producto_sku: VARCHAR(30)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-detalle">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-detalle-5" value="cantidad: INT" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-detalle">
+          <mxGeometry y="140" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-detalle-6" value="precio_unitario: DECIMAL(10,2)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-detalle">
+          <mxGeometry y="162" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-detalle-7" value="subtotal: DECIMAL(10,2)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-detalle">
+          <mxGeometry y="184" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-detalle-8" value="tipo_producto: VARCHAR(50)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-detalle">
+          <mxGeometry y="206" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-detalle-9" value="extras: JSON" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-detalle">
+          <mxGeometry y="228" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-mon" value="detalle_monedas_cuadre" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="720" y="400" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="T-mon-0" value="id: INT UNSIGNED {PK, AI}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="T-mon">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-mon-1" value="cuadre_id: INT UNSIGNED {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="T-mon">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-mon-2" value="denominacion: DECIMAL(10,2)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-mon">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-mon-3" value="cantidad: INT" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-mon">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-mon-4" value="subtotal: DECIMAL(10,2)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-mon">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-bil" value="detalle_billetes_cuadre" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="720" y="600" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="T-bil-0" value="id: INT UNSIGNED {PK, AI}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="T-bil">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-bil-1" value="cuadre_id: INT UNSIGNED {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="T-bil">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-bil-2" value="denominacion: DECIMAL(10,2)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-bil">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-bil-3" value="cantidad: INT" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-bil">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-bil-4" value="subtotal: DECIMAL(10,2)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-bil">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-productos" value="productos" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="90" width="300" height="294" as="geometry" />
+        </mxCell>
+        <mxCell id="T-productos-0" value="id: INT UNSIGNED {PK, AI}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="T-productos">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-productos-1" value="sku: VARCHAR(30) {UQ}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-productos">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-productos-2" value="nombre: VARCHAR(150)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-productos">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-productos-3" value="categoria_id: INT UNSIGNED {FK}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=2;fontColor=#1F3864;" vertex="1" parent="T-productos">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-productos-4" value="descripcion: TEXT" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-productos">
+          <mxGeometry y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-productos-5" value="precio: DECIMAL(10,2)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-productos">
+          <mxGeometry y="140" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-productos-6" value="stock: INT" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-productos">
+          <mxGeometry y="162" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-productos-7" value="stock_minimo: INT" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-productos">
+          <mxGeometry y="184" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-productos-8" value="imagen: VARCHAR(255)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-productos">
+          <mxGeometry y="206" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-productos-9" value="activo: TINYINT(1)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-productos">
+          <mxGeometry y="228" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-productos-10" value="fecha_creacion: TIMESTAMP" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-productos">
+          <mxGeometry y="250" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-productos-11" value="fecha_actualizacion: TIMESTAMP" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-productos">
+          <mxGeometry y="272" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-categorias" value="categorias_producto" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="460" width="300" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="T-categorias-0" value="id: INT UNSIGNED {PK, AI}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;fontStyle=1;fontColor=#7F6000;fillColor=#FFF9E6;" vertex="1" parent="T-categorias">
+          <mxGeometry y="30" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-categorias-1" value="nombre: VARCHAR(50) {UQ}" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-categorias">
+          <mxGeometry y="52" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-categorias-2" value="descripcion: VARCHAR(200)" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-categorias">
+          <mxGeometry y="74" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="T-categorias-3" value="fecha_creacion: TIMESTAMP" style="text;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="T-categorias">
+          <mxGeometry y="96" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-ventas-usuarios" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=1;exitY=0.15;exitDx=0;exitDy=0;entryX=0;entryY=0.15;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=1;startSize=10;endArrow=ERzeroToMany;endFill=1;endSize=10;" edge="1" parent="1" source="T-usuarios" target="T-ventas">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-ventas-usuarios-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-ventas-usuarios">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-ventas-usuarios-b" value="N" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-ventas-usuarios">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-asist-usuarios" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=1;startSize=10;endArrow=ERzeroToMany;endFill=1;endSize=10;" edge="1" parent="1" source="T-usuarios" target="T-asistencias">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-asist-usuarios-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-asist-usuarios">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-asist-usuarios-b" value="N" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-asist-usuarios">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-cuadres-usuarios" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=1;exitY=0.6;exitDx=0;exitDy=0;entryX=0;entryY=0.15;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=1;startSize=10;endArrow=ERzeroToMany;endFill=1;endSize=10;" edge="1" parent="1" source="T-usuarios" target="T-cuadres">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-cuadres-usuarios-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-cuadres-usuarios">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-cuadres-usuarios-b" value="N" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-cuadres-usuarios">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-prod-categorias" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=1;startSize=10;endArrow=ERzeroToMany;endFill=1;endSize=10;" edge="1" parent="1" source="T-categorias" target="T-productos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-prod-categorias-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-prod-categorias">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-prod-categorias-b" value="N" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-prod-categorias">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-det-ventas" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=1;exitY=0.2;exitDx=0;exitDy=0;entryX=0;entryY=0.2;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=1;startSize=10;endArrow=ERoneToMany;endFill=1;endSize=10;" edge="1" parent="1" source="T-ventas" target="T-detalle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-det-ventas-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-det-ventas">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-det-ventas-b" value="N" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-det-ventas">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-det-productos" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=0;exitY=0.2;exitDx=0;exitDy=0;entryX=1;entryY=0.2;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=1;startSize=10;endArrow=ERzeroToMany;endFill=1;endSize=10;" edge="1" parent="1" source="T-productos" target="T-detalle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-det-productos-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-det-productos">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-det-productos-b" value="N" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-det-productos">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-mon-cuadres" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=1;exitY=0.2;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=1;startSize=10;endArrow=ERoneToMany;endFill=1;endSize=10;" edge="1" parent="1" source="T-cuadres" target="T-mon">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-mon-cuadres-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-mon-cuadres">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-mon-cuadres-b" value="N" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-mon-cuadres">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-bil-cuadres" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F3864;strokeWidth=1.5;exitX=1;exitY=0.45;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=1;startSize=10;endArrow=ERoneToMany;endFill=1;endSize=10;" edge="1" parent="1" source="T-cuadres" target="T-bil">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-bil-cuadres-a" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-bil-cuadres">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-bil-cuadres-b" value="N" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontStyle=1;fontColor=#1F3864;" vertex="1" connectable="0" parent="fk-bil-cuadres">
+          <mxGeometry x="1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-leyenda" value="Leyenda (notación ER)" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="700" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-leyenda-txt" value="&amp;bull; Amarillo/negrita = {PK} clave primaria (AI = autoincrement).&lt;br&gt;&amp;bull; Cursiva azul = {FK} clave foránea.&lt;br&gt;&amp;bull; {UQ} = restriccion UNIQUE.&lt;br&gt;&amp;bull; Pata de gallo (N) = muchos; barra (1) = exactamente uno.&lt;br&gt;&amp;bull; Todas las tablas usan ENGINE=InnoDB." style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#1F3864;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="p2-leyenda">
+          <mxGeometry y="26" width="300" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-objetos" value="Objetos programables" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="620" width="300" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-objetos-txt" value="&lt;b&gt;Triggers&lt;/b&gt;&lt;br&gt;&amp;bull; trg_ventas_after_insert: AFTER INSERT ON detalle_venta -&amp;gt; descuenta stock.&lt;br&gt;&amp;bull; trg_ventas_before_delete: BEFORE DELETE ON ventas -&amp;gt; devuelve stock.&lt;br&gt;&lt;br&gt;&lt;b&gt;Vistas&lt;/b&gt;&lt;br&gt;&amp;bull; v_ventas_resumen&lt;br&gt;&amp;bull; v_productos_stock_bajo&lt;br&gt;&amp;bull; v_cuadres_historial&lt;br&gt;&lt;br&gt;&lt;b&gt;Índices&lt;/b&gt; sobre fecha_venta, estado, categoria_id, activo, stock y sku." style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#1F3864;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="p2-objetos">
+          <mxGeometry y="26" width="300" height="204" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p-notación" name="3. Notación relacional">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p3-titulo" value="&lt;b&gt;3. Notación relacional, integridad y mapeo UML -&amp;gt; Relacional&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-sub" value="INF-312 Base de Datos I - Unidades II, III y V: apoyo escrito del diagrama (PK subrayada, FK con flecha al padre, políticas ON DELETE y 3FN)" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="52" width="1400" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-notación" value="Notación relacional (PK subrayada, FK -&amp;gt; tabla)" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="740" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-notación-txt" value="USUARIOS(&lt;u&gt;id&lt;/u&gt;, usuario, password, nombre, rol, codigo, activo, fecha_creacion, fecha_actualizacion)&lt;br&gt;CATEGORIAS_PRODUCTO(&lt;u&gt;id&lt;/u&gt;, nombre, descripcion, fecha_creacion)&lt;br&gt;PRODUCTOS(&lt;u&gt;id&lt;/u&gt;, sku, nombre, &lt;i&gt;categoria_id -&amp;gt; CATEGORIAS_PRODUCTO&lt;/i&gt;, descripcion, precio, stock, stock_minimo, imagen, activo, fecha_creacion, fecha_actualizacion)&lt;br&gt;VENTAS(&lt;u&gt;id&lt;/u&gt;, numero_venta, fecha_venta, &lt;i&gt;vendedor_id -&amp;gt; USUARIOS&lt;/i&gt;, vendedor_nombre, cliente, subtotal, impuesto, total, estado, metodo_pago, observaciones, fecha_creacion)&lt;br&gt;DETALLE_VENTA(&lt;u&gt;id&lt;/u&gt;, &lt;i&gt;venta_id -&amp;gt; VENTAS&lt;/i&gt;, &lt;i&gt;producto_id -&amp;gt; PRODUCTOS&lt;/i&gt;, producto_nombre, producto_sku, cantidad, precio_unitario, subtotal, tipo_producto, extras)&lt;br&gt;CUADRES_CAJA(&lt;u&gt;id&lt;/u&gt;, fecha_cuadre, &lt;i&gt;usuario_id -&amp;gt; USUARIOS&lt;/i&gt;, usuario_nombre, usuario_rol, codigo_empleado, total_monedas, total_billetes, total_efectivo, observaciones)&lt;br&gt;DETALLE_MONEDAS_CUADRE(&lt;u&gt;id&lt;/u&gt;, &lt;i&gt;cuadre_id -&amp;gt; CUADRES_CAJA&lt;/i&gt;, denominacion, cantidad, subtotal)&lt;br&gt;DETALLE_BILLETES_CUADRE(&lt;u&gt;id&lt;/u&gt;, &lt;i&gt;cuadre_id -&amp;gt; CUADRES_CAJA&lt;/i&gt;, denominacion, cantidad, subtotal)&lt;br&gt;ASISTENCIAS(&lt;u&gt;id&lt;/u&gt;, &lt;i&gt;usuario_id -&amp;gt; USUARIOS&lt;/i&gt;, usuario_nombre, usuario_rol, codigo_empleado, fecha_entrada, fecha_salida, generado_hoy, activo)" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;fontFamily=Courier New;fillColor=#F5F5F5;strokeColor=#1F3864;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="p3-notación">
+          <mxGeometry y="26" width="740" height="294" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-integridad" value="Reglas de integridad referencial (ON DELETE / ON UPDATE)" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="440" width="740" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-integridad-txt" value="&amp;bull; productos.categoria_id -&amp;gt; categorias_producto(id): &lt;b&gt;SET NULL&lt;/b&gt; / CASCADE&lt;br&gt;&amp;bull; ventas.vendedor_id -&amp;gt; usuarios(id): &lt;b&gt;RESTRICT&lt;/b&gt; / CASCADE&lt;br&gt;&amp;bull; detalle_venta.venta_id -&amp;gt; ventas(id): &lt;b&gt;CASCADE&lt;/b&gt; / CASCADE&lt;br&gt;&amp;bull; detalle_venta.producto_id -&amp;gt; productos(id): &lt;b&gt;RESTRICT&lt;/b&gt; / CASCADE&lt;br&gt;&amp;bull; cuadres_caja.usuario_id -&amp;gt; usuarios(id): &lt;b&gt;RESTRICT&lt;/b&gt; / CASCADE&lt;br&gt;&amp;bull; detalle_monedas_cuadre.cuadre_id -&amp;gt; cuadres_caja(id): &lt;b&gt;CASCADE&lt;/b&gt;&lt;br&gt;&amp;bull; detalle_billetes_cuadre.cuadre_id -&amp;gt; cuadres_caja(id): &lt;b&gt;CASCADE&lt;/b&gt;&lt;br&gt;&amp;bull; asistencias.usuario_id -&amp;gt; usuarios(id): &lt;b&gt;RESTRICT&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Dominio:&lt;/b&gt; CHECK precio &amp;gt;= 0 y stock &amp;gt;= 0; ENUM en rol, estado y metodo_pago; UNIQUE en usuario, codigo, sku, numero_venta y nombre de categoría." style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#1F3864;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="p3-integridad">
+          <mxGeometry y="26" width="740" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-mapeo" value="Mapeo UML -&amp;gt; Relacional (Unidad II)" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="90" width="740" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-mapeo-txt" value="&amp;bull; &lt;b&gt;Clase&lt;/b&gt; -&amp;gt; tabla; &lt;b&gt;atributo&lt;/b&gt; -&amp;gt; columna con su dominio.&lt;br&gt;&amp;bull; &lt;b&gt;Asociación 1:N&lt;/b&gt; (CategoriaProducto-Producto, Usuario-Venta, Usuario-CuadreCaja, Usuario-Asistencia) -&amp;gt; FK en el lado &amp;quot;muchos&amp;quot;.&lt;br&gt;&amp;bull; &lt;b&gt;Asociación N:M&lt;/b&gt; (Venta-Producto) -&amp;gt; clase intermedia DETALLE_VENTA con PK propia, dos FK y atributos propios (cantidad, precio_unitario, subtotal).&lt;br&gt;&amp;bull; &lt;b&gt;Composición&lt;/b&gt; (CuadreCaja - DetalleMoneda / DetalleBillete): cada detalle existe solo con su cuadre (-&amp;gt; ON DELETE CASCADE).&lt;br&gt;&amp;bull; &lt;b&gt;Atributos derivados&lt;/b&gt; (total = subtotal + impuesto; subtotal = cantidad x precio_unitario) no se almacenan como datos independientes.&lt;br&gt;&amp;bull; &lt;b&gt;Atributo multivaluado&lt;/b&gt; (extras) se resuelve con una columna JSON controlada por la aplicación." style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#1F3864;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="p3-mapeo">
+          <mxGeometry y="26" width="740" height="234" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-normalización" value="Verificación de normalización (Unidad V)" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="380" width="740" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-normalización-txt" value="&lt;b&gt;1FN&lt;/b&gt; - valores atómicos en todas las columnas; las denominaciones del cuadre se guardan una fila por denominacion, no en listas.&lt;br&gt;&lt;b&gt;2FN&lt;/b&gt; - todas las tablas usan PK simple (id), por lo que no existen dependencias parciales.&lt;br&gt;&lt;b&gt;3FN&lt;/b&gt; - los datos de catalogo (productos, categorias, usuarios) viven en sus propias tablas; no hay dependencias transitivas.&lt;br&gt;&lt;b&gt;Desnormalización justificada&lt;/b&gt; - vendedor_nombre, usuario_nombre, producto_nombre y producto_sku se copian al documento para conservar el valor histórico del comprobante (dato congelado, no redundancia de catalogo)." style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#1F3864;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="p3-normalización">
+          <mxGeometry y="26" width="740" height="174" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-resumen" value="Resumen del esquema" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="600" width="740" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-resumen-txt" value="9 tablas - 9 PK - 8 FK - 3 vistas - 2 triggers - 12 índices.&lt;br&gt;&lt;br&gt;&lt;b&gt;Flujo de ventas:&lt;/b&gt; USUARIOS abre VENTAS -&amp;gt; VENTAS contiene DETALLE_VENTA -&amp;gt; DETALLE_VENTA referencia PRODUCTOS -&amp;gt; PRODUCTOS pertenece a CATEGORIAS_PRODUCTO.&lt;br&gt;&lt;b&gt;Flujo de caja:&lt;/b&gt; USUARIOS realiza CUADRES_CAJA -&amp;gt; se detalla en DETALLE_MONEDAS_CUADRE y DETALLE_BILLETES_CUADRE.&lt;br&gt;&lt;b&gt;Personal:&lt;/b&gt; USUARIOS registra ASISTENCIAS." style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#1F3864;spacingLeft=8;spacingRight=8;spacingTop=6;" vertex="1" parent="p3-resumen">
+          <mxGeometry y="26" width="740" height="144" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
